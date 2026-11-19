@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Local Voyage embeddings cache (regenerated automatically)
+.embeddings_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
